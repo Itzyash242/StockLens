@@ -4,6 +4,8 @@ Professional dark-themed analytics dashboard built with **Python, SQLite (SQL), 
 
 <img width="2880" height="1800" alt="stocklens" src="https://github.com/user-attachments/assets/40a22d78-15f8-4403-a1d3-b97d2286f0be" />
 
+#Live on: https://expensetracker-webs.netlify.app
+
 ## Features
 1. SQL database (stocks, prices, indexed, window-function view)
 2. Live data ingestion from Yahoo Finance + offline demo-data fallback
